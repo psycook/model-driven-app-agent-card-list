@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Microsoft.PowerPlatform.Dataverse.MCP --help)",
+      "Read(//c/Users/simoncook/.claude/**)",
+      "Bash(claude mcp add --transport stdio --scope user dataverse-mcp -- Microsoft.PowerPlatform.Dataverse.MCP --ConnectionUrl \"https://smc-dev-2024.crm.dynamics.com/\" --MCPServerName \"DataverseMCPServer\" --TenantId \"14a1b9c2-90c5-42c6-b9f7-79324e898aaa\" --EnableHttpLogging \"true\" --EnableMsalLogging \"false\" --Debug \"false\" --BackendProtocol \"HTTP\")",
+      "Bash(claude mcp get dataverse-mcp)",
+      "Bash(claude mcp list)",
+      "Read(//c/Users/simoncook/AppData/Roaming/Claude/**)",
+      "Read(//c/Users/simoncook/**)",
+      "Bash(claude mcp remove dataverse-mcp -s user)",
+      "Bash(claude mcp add --transport stdio --scope user dataverse-mcp -- Microsoft.PowerPlatform.Dataverse.MCP --ConnectionUrl \"https://make.preview.powerautomate.com/environments/52e6a828-d73c-e673-abe8-719470afcb06/connections?apiName=shared_commondataserviceforapps&connectionName=0812934d002c41dbbb8558934e3769d4\" --MCPServerName \"DataverseMCPServer\" --TenantId \"14a1b9c2-90c5-42c6-b9f7-79324e898aaa\" --EnableHttpLogging \"true\" --EnableMsalLogging \"false\" --Debug \"false\" --BackendProtocol \"HTTP\")",
+      "Bash(pac auth list)"
+    ]
+  }
+}

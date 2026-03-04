@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+out/
+bin/
+obj/
+
+# Solution packages
+*.zip
+
+# npm
+npm-debug.log*
+package-lock.json
+
+# TypeScript
+*.js.map
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.suo
+*.user
